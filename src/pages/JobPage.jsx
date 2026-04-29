@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
-import toast from "react-toastify";
+import { toast } from "react-toastify";
 import Spinner from "../components/Spinner";
 import { FaArrowLeft } from "react-icons/fa6";
 import { FaMapMarkerAlt } from "react-icons/fa";
